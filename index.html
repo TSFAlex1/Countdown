@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countdown</title>
+
+  <style>
+    /* ---- Base page styling ---- */
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0d0d0e;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      width: 95%;
+      max-width: 700px;
+      background: #16171a;
+      border-radius: 18px;
+      padding: 40px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+      text-align: center;
+      border: 1px solid #2a2d33;
+      animation: fadeIn 0.7s ease;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      font-weight: 600;
+      letter-spacing: 1px;
+    }
+
+    .description {
+      font-size: 1rem;
+      opacity: 0.8;
+      margin-bottom: 35px;
+    }
+
+    /* ---- Countdown widget container ---- */
+    .countdown-box {
+      padding: 30px 0;
+      background: #1e1f23;
+      border-radius: 16px;
+      border: 1px solid #2e3138;
+      box-shadow: inset 0 0 25px rgba(0, 0, 0, 0.25);
+      transition: 0.3s;
+    }
+
+    .countdown-box:hover {
+      transform: scale(1.02);
+      box-shadow: 0 0 25px rgba(100, 100, 255, 0.15);
+    }
+
+    /* ---- Footer ---- */
+    footer {
+      margin-top: 25px;
+      font-size: 0.75rem;
+      opacity: 0.6;
+      user-select: none;
+    }
+
+    a {
+      color: #7fa8ff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+
+    <h1>Beat Saber OST 8 Countdown</h1>
+    <p class="description">Automatically updated timer until release.</p>
+
+    <div class="countdown-box">
+      <script src="https://cdn.logwork.com/widget/countdown.js"></script>
+      <a href="https://logwork.com/countdown-timer"
+        class="countdown-timer"
+        data-style="circles"
+        data-timezone="Europe/London"
+        data-date="2025-11-26 17:00">
+        Beat Saber OST 8
+      </a>
+    </div>
+
+    <footer>countdown website --- TSFAlex</footer>
+  </div>
+</body>
+</html>
